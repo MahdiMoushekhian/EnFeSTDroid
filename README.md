@@ -44,10 +44,6 @@ in the `notebooks/` folder instead:
 
 ---
 
-Thanks for clarifying — let’s rewrite those sections properly with your actual repo name and username so it looks clean and professional:
-
----
-
 ## ⚙️ Installation
 To set up the project locally, run:
 
