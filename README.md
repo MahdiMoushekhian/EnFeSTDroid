@@ -20,6 +20,14 @@ DOI: [https://doi.org/10.1016/j.compeleceng.2025.110763](https://doi.org/10.1016
 - Designed to be **modular and reproducible** for research and teaching purposes.  
 
 ---
+## 🚧 Development Status
+The modular `src/` implementation is currently under development. 
+For a more accurate and detailed review, please use the notebooks 
+in the `notebooks/` folder instead:
+- **notebook.ipynb** — main version of the paper's implementation.
+- **notebook_CV.ipynb** — cross-validation version of the paper.
+
+---
 
 ## 📂 Structure
 ```
@@ -70,7 +78,9 @@ python src/evaluate.py --model checkpoints/best_model.pth
 ---
 
 ### Visualize
-Open the Jupyter notebooks in `notebooks/` for plots and analysis.
+Open the Jupyter notebooks in `notebooks/` for plots and analysis:
+- `notebook.ipynb` — main version
+- `notebook_CV.ipynb` — cross-validation version of the paper
 
 ---
 
