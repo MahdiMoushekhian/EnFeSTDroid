@@ -24,8 +24,8 @@ DOI: [https://doi.org/10.1016/j.compeleceng.2025.110763](https://doi.org/10.1016
 The modular `src/` implementation is currently under development. 
 For a more accurate and detailed review, please use the notebooks 
 in the `notebooks/` folder instead:
-- **notebook.ipynb** — main version of the paper's implementation.
-- **notebook_CV.ipynb** — cross-validation version of the paper.
+- **EnFeSTDroid.ipynb** — main version of the paper's implementation.
+- **EnFeSTDroid_CV.ipynb** — cross-validation version of the paper.
 
 ---
 
@@ -75,8 +75,8 @@ python src/evaluate.py --model checkpoints/best_model.pth
 
 ### Visualize
 Open the Jupyter notebooks in `notebooks/` for plots and analysis:
-- `notebook.ipynb` — main version
-- `notebook_CV.ipynb` — cross-validation version of the paper
+- `EnFeSTDroid.ipynb` — main version
+- `EnFeSTDroid_CV.ipynb` — cross-validation version of the paper
 
 ---
 
